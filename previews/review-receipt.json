@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 65408,
-    "path": "\\\\?\\C:\\github\\poiesis\\skid-mod-brick-press\\dist\\skid-mod-brick-press.10d",
+    "path": "\\/?/<workspace>/poiesis/skid-mod-brick-press/dist/skid-mod-brick-press.10d",
     "sha256": "1791125b516a5cb7f8503ba8531b1019a6015e42d965eb7854636723a1129eac"
   },
   "textures": {
